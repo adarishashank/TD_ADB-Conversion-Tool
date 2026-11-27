@@ -18,7 +18,7 @@ python td_to_databricks_schema_automation.py \
   --td-host your.td.host \
   --td-user USER \
   --td-pass 'PASSWORD' \
-  [--catalog apacmdip] [--schema gold_eame] [--force-string-time]
+  [--catalog my_catalog] [--schema my_schema] [--force-string-time]
 
 Notes
 -----

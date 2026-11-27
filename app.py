@@ -44,13 +44,13 @@ with st.expander("Databricks Target", expanded=True):
     with c1:
         # Environment selection
         env = st.selectbox("Target Environment", ["Dev", "QA", "Prod"], index=0)
-        # Map environment to catalog
+        # Map environment to catalog (edit these to your Unity Catalog names)
         env_map = {
-            "Dev": "uc_dev_apac_mdip_01",
-            "QA": "uc_qa_apac_mdip_01",
-            "Prod": "uc_prod_apac_mdip_01"
+            "Dev": "dev_catalog",
+            "QA": "qa_catalog",
+            "Prod": "prod_catalog"
         }
-        catalog = env_map.get(env, "uc_dev_apac_mdip_01")
+        catalog = env_map.get(env, "dev_catalog")
         st.info(f"Catalog: {catalog}")
     with c2:
         schema = st.text_input("Schema / Database (optional)", value="")
